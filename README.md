@@ -64,22 +64,4 @@ Then open `http://localhost:8080`.
 
 ---
 
-## Deployment
 
-### Option 1: Vercel
-1. Push this repository to GitHub.
-2. In Vercel, click **Add New -> Project** and import the repository.
-3. Leave **Framework Preset** as `Other` and **Build Command** empty (static site).
-4. Click **Deploy**.
-
-Or deploy directly with the Vercel CLI:
-
-```bash
-npx vercel --prod
-```
-
-### Option 2: GitHub Pages
-1. Push this repository to GitHub.
-2. Go to **Settings -> Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-4. Your site will be live at `https://<username>.github.io/<repo-name>/`. Relative asset paths (`assets/portrait.jpg`, `assets/resume.pdf`) work both at root domains and GitHub Pages subpaths.
